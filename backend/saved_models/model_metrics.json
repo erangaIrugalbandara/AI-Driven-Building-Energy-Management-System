@@ -1,0 +1,47 @@
+{
+    "model_info": {
+        "building_id": 1199,
+        "meter_type": 0,
+        "time_steps": 24,
+        "total_parameters": 128833,
+        "training_samples": 6983,
+        "test_samples": 1728
+    },
+    "train_metrics": {
+        "MAE": 1.0056374205559657,
+        "RMSE": 1.3615585036851243,
+        "MAPE": 5.246193395635427,
+        "R2": 0.7000734803983881,
+        "Accuracy": 94.75380660436457
+    },
+    "test_metrics": {
+        "MAE": 2.100360112499308,
+        "RMSE": 2.4411825359600425,
+        "MAPE": 11.93676981307705,
+        "R2": 0.7415014486130251,
+        "Accuracy": 88.06323018692295
+    },
+    "feature_columns": [
+        "air_temperature",
+        "dew_temperature",
+        "sea_level_pressure",
+        "wind_speed",
+        "cloud_coverage",
+        "hour_sin",
+        "hour_cos",
+        "day_sin",
+        "day_cos",
+        "month_sin",
+        "month_cos",
+        "weekday_sin",
+        "weekday_cos",
+        "meter_reading_lag_1",
+        "meter_reading_lag_2",
+        "meter_reading_lag_3",
+        "meter_reading_lag_6",
+        "meter_reading_lag_12",
+        "meter_reading_lag_24",
+        "meter_reading_rolling_mean_24",
+        "meter_reading_rolling_std_24"
+    ]
+}
